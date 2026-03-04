@@ -1,0 +1,49 @@
+AI Model Provider,Domain,Risk Score
+AWS Bedrock API,bedrock.amazonaws.com,10
+Azure OpenAI API,openai.azure.com,10
+GCP Vertex AI API,aiplatform.googleapis.com,10
+GitHub Copilot Enterprise API,api.enterprise.githubcopilot.com,10
+Google Gemini API,generativelanguage.googleapis.com,10
+OpenAI API,api.openai.com,10
+AWS SageMaker Runtime API,runtime.sagemaker.amazonaws.com,9
+Cloudflare Workers AI,api.cloudflare.com,8
+Cohere API,api.cohere.com,8
+IBM watsonx API,us-south.ml.cloud.ibm.com,8
+Oracle OCI Generative AI API,inference.generativeai.us-chicago-1.oci.oraclecloud.com,8
+X AI API,api.x.ai,8
+AI21 Labs API,api.ai21.com,7
+Aleph Alpha API,api.aleph-alpha.com,7
+Alibaba Cloud DashScope API,dashscope.aliyuncs.com,7
+Anthropic Claude API,api.anthropic.com,7
+Baidu Qianfan API,qianfan.baidubce.com,7
+Hugging Face Inference API,api-inference.huggingface.co,7
+Mistral API,api.mistral.ai,7
+Requesty API,router.requesty.ai,7
+Stability AI API,api.stability.ai,7
+Tencent Hunyuan API,hunyuan.tencentcloudapi.com,7
+Writer API,api.writer.com,7
+Bytedance Doubao API,ark.cn-beijing.volces.com,6
+Groq API,api.groq.com,6
+Jina AI API,api.jina.ai,6
+NVIDIA NIM API,api.nvcf.nvidia.com,6
+Perplexity AI API,api.perplexity.ai,6
+Reka AI API,api.reka.ai,6
+Replicate API,api.replicate.com,6
+Together AI API,api.together.xyz,6
+Upstage Solar API,api.upstage.ai,6
+Voyage AI API,api.voyageai.com,6
+01.AI API,api.lingyiwanwu.com,5
+DeepSeek API,api.deepseek.com,5
+Fireworks AI API,api.fireworks.ai,5
+Lepton AI API,api.lepton.ai,5
+Minimax API,api.minimax.chat,5
+Modal API,api.modal.com,5
+Moonshot AI (Kimi) API,api.moonshot.cn,5
+OctoAI API,api.octo.ai,5
+Predibase API,api.predibase.com,5
+RunPod API,api.runpod.ai,5
+Samba Nova API,api.sambanova.ai,5
+Zhipu AI (ChatGLM) API,open.bigmodel.cn,5
+AskSage API,api.asksage.ai,4
+OpenRouter API,openrouter.ai,4
+SiliconFlow API,api.siliconflow.cn,4
