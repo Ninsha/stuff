@@ -1,0 +1,16 @@
+let AIModelProvider = materialize(
+    externaldata(AIModel:string, AIAPIUrl:string, RiskScore:string)
+    [h'https://raw.githubusercontent.com/Ninsha/stuff/refs/heads/main/AIModelProvider.csv']
+    with (format='csv', ignoreFirstRecord=true)
+    | project AIAPIUrl
+);
+DeviceNetworkEvents
+| where Timestamp > ago(30d)
+| where RemoteUrl has_any(AIModelProvider)
+| extend AIProvider = replace_string(RemoteUrl, "https://", "")
+| summarize 
+    Count = count(),
+    Equipos = make_set(DeviceName),
+    Usuarios = make_set(InitiatingProcessAccountName)
+  by AIProvider
+| sort by Count desc
